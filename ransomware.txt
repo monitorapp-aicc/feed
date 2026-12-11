@@ -11,8 +11,8 @@
 #################################################
 # feed: ransomware
 # format: md5
-# data_date: 2026-12-10
-# generated: 2026-12-11T01:10:22+09:00
+# data_date: 2026-12-11
+# generated: 2026-12-12T01:10:18+09:00
 # count: 44
 # sha256: 3e8150a6265243a826bf4939cdd2514f5ce5dcc17bffcfbe0792808c199d8eb4
 #
